@@ -1,0 +1,90 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+  background: #f2f4f8;
+}
+
+/* Main app container */
+.App,
+div {
+  max-width: 420px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input */
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Add button */
+button {
+  padding: 10px 14px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* Todo list */
+ul {
+  list-style: none;
+}
+
+/* Todo item */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Delete button */
+li button {
+  background: #ef4444;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+li button:hover {
+  background: #dc2626;
+}
